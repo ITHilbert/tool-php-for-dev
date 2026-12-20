@@ -8,3 +8,4 @@
 ./uninstall/php8.3 -y
 ./uninstall/php8.4 -y
 ./uninstall/php8.5 -y
+./uninstall/php8.6 -y

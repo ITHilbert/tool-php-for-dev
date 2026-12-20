@@ -3,7 +3,7 @@
 Easy to change php Version
 
 ## Install
-Apache, MariaDB, PHP7.2 - PHP 8.5
+Apache, MariaDB, PHP7.2 - PHP 8.6
 
 ````
 ./install/all
@@ -23,9 +23,13 @@ Add PHP Repository
 addPHPRepository
 ````
 
-PHP7.2 - PHP8.5
+PHP7.2 - PHP8.6
 ````
 ./install/allPHP
+````
+PHP 8.6
+````
+./install/php8.6
 ````
 PHP 8.5
 ````
@@ -67,7 +71,7 @@ phpMyAdmin
 
 ## Uninstall
 
-Apache, MariaDB, PHP7.2 - PHP 8.5
+Apache, MariaDB, PHP7.2 - PHP 8.6
 ````
 ./uninstall/all
 ````
@@ -108,6 +112,10 @@ Use your php config file
 ````
 
 ## Set PHP Version
+PHP 8.6
+````
+./setVersion/php8.6
+````
 PHP 8.5
 ````
 ./setVersion/php8.5
